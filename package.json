@@ -1,0 +1,16 @@
+{
+  "name": "marko6-callback-serialisation",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "marko-run build",
+    "dev": "marko-run",
+    "preview": "marko-run preview",
+    "measure": "node measure.mjs"
+  },
+  "dependencies": {
+    "@marko/run": "0.11.20",
+    "marko": "6.5.3"
+  }
+}

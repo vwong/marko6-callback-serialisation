@@ -1,0 +1,12 @@
+export interface Input {
+  pageNumber: number;
+  totalPages: number;
+  href: (pageNumber: number) => string;
+}
+
+<const/isFirst=input.pageNumber === 1>
+<const/isLast=input.pageNumber === input.totalPages>
+<nav>
+  <${isFirst ? "span" : "a"} href=input.href(isFirst ? 1 : input.pageNumber - 1)>Prev</>
+  <${isLast ? "span" : "a"} href=input.href(isLast ? input.pageNumber : input.pageNumber + 1)>Next</>
+</nav>

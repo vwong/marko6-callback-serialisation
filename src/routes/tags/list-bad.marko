@@ -1,0 +1,14 @@
+export interface Input {
+  pageHref: (search: { page: number }) => string;
+  data: { id: number; payload: string }[];
+}
+
+<const/page=2>
+<pagination
+  pageNumber=page
+  totalPages=5
+  href(pageNumber) {
+    // method call on `input`: the callback captures all of `input`
+    return input.pageHref({ page: pageNumber });
+  }
+/>
